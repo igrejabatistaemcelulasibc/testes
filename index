@@ -1,0 +1,563 @@
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Tefinha Barbearia" />
+    <title>Tefinha Barbearia</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Navegação principal">
+        <button
+          class="mobile-menu-toggle"
+          type="button"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-group nav-group-left">
+          <a href="#inicio">Início</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#planos">Planos por Assinatura</a>
+        </div>
+
+        <a class="brand" href="#inicio" aria-label="Tefinha Barbearia">
+          <img
+            src="https://convidatasshop.wordpress.com/wp-content/uploads/2026/07/inserir-um-titulo-1.png"
+            alt="Tefinha Barbearia"
+          />
+        </a>
+
+        <div class="nav-group nav-group-right">
+          <a href="#localizacao">Localização</a>
+          <a href="#clientes">Clientes</a>
+          <a href="#time">Time</a>
+          <a
+            class="whatsapp"
+            href="https://wa.me/5563991396063?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Tefinha%20Barbearia."
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Fale conosco pelo WhatsApp"
+          >
+            <img
+              src="https://convidatasshop.wordpress.com/wp-content/uploads/2026/07/inserir-um-titulo-2.png?w=52"
+              alt=""
+            />
+          </a>
+        </div>
+      </nav>
+
+      <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+        <nav aria-label="Navegação mobile">
+          <a href="#inicio">Início</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#planos">Planos por Assinatura</a>
+          <a href="#localizacao">Localização</a>
+          <a href="#clientes">Clientes</a>
+          <a href="#time">Time</a>
+          <a
+            class="mobile-menu-whatsapp"
+            href="https://wa.me/5563991396063?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Tefinha%20Barbearia."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            WhatsApp
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <h1 id="hero-title">
+            <span class="hero-line">Agende uma</span>
+            <span class="hero-line hero-middle-line">
+              <span class="experience">
+                <span class="experience-text">experiência</span>
+              </span><span> na</span>
+            </span>
+            <span class="hero-line">Tefinha Barbearia</span>
+          </h1>
+
+          <a
+            class="hero-button"
+            href="https://wa.me/5563991396063?text=Agendar%20experi%C3%AAncia%20na%20Tefinha%20Barbearia"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Agendar experiência na Tefinha Barbearia
+          </a>
+        </div>
+      </section>
+      <section class="stats" aria-label="Números da Tefinha Barbearia">
+        <div class="stat-item">
+          <strong class="stat-number" data-counter="50000">+50.000</strong>
+          <span class="stat-label">atendimentos</span>
+        </div>
+        <div class="stat-item">
+          <strong class="stat-number" data-counter="200">+200</strong>
+          <span class="stat-label">membros do clube</span>
+        </div>
+        <div class="stat-item">
+          <strong class="stat-number" data-counter="3">+3</strong>
+          <span class="stat-label">anos de mercado</span>
+        </div>
+        <div class="stat-item">
+          <strong class="stat-number" data-counter="17">+17</strong>
+          <span class="stat-label">serviços disponíveis</span>
+        </div>
+      </section>
+      <section class="services-section" id="servicos" aria-labelledby="services-title">
+        <h2 id="services-title">Serviços</h2>
+
+        <div class="services-carousel">
+          <button
+            class="carousel-arrow carousel-arrow-prev"
+            type="button"
+            aria-label="Ver serviços anteriores"
+          >
+            <img
+              src="https://convidatasshop.wordpress.com/wp-content/uploads/2026/07/inserir-um-titulo-30.png?w=72"
+              alt=""
+            />
+          </button>
+
+          <div class="services-viewport">
+            <div class="services-track"></div>
+          </div>
+
+          <button
+            class="carousel-arrow carousel-arrow-next"
+            type="button"
+            aria-label="Ver próximos serviços"
+          >
+            <img
+              src="https://convidatasshop.wordpress.com/wp-content/uploads/2026/07/inserir-um-titulo-29.png?w=72"
+              alt=""
+            />
+          </button>
+        </div>
+
+        <button class="mobile-services-more" type="button">
+          Ver mais serviços
+        </button>
+      </section>
+      <section class="club-section" id="planos" aria-labelledby="club-title">
+        <div class="club-container">
+          <h2 id="club-title">Tefinha <span>Club</span></h2>
+
+          <div class="club-intro">
+            <p class="club-headline">
+              O nosso <span>clube de assinaturas</span> é pra você que quer:
+            </p>
+
+            <ul class="club-benefits">
+              <li>Manter seu visual alinhado sempre</li>
+              <li>Praticidade no pagamento</li>
+              <li>Ter uma economia inteligente</li>
+              <li>Ter previsibilidade de gastos</li>
+              <li>Ter benefícios exclusivos</li>
+            </ul>
+          </div>
+
+          <p class="club-summary">
+            <span>No Tefinha Club você se mantém</span><br />
+            sempre alinhado, gastando menos.
+          </p>
+
+          <p class="club-invitation">Assine um de nossos planos:</p>
+
+          <div class="plans-grid">
+            <article class="plan-card">
+              <div class="plan-content">
+                <h3>Corte ilimitado</h3>
+                <p class="plan-days">Segunda à sexta</p>
+                <ul class="plan-features">
+                  <li>Penteado</li>
+                  <li>Pezinho</li>
+                  <li>Corte seu cabelo quantas vezes quiser</li>
+                </ul>
+                <p class="plan-price">R$99,90 <span>mensais</span></p>
+                <button class="plan-button" type="button">Assinar plano</button>
+              </div>
+            </article>
+
+            <article class="plan-card plan-card-popular">
+              <span class="popular-ribbon">Mais popular</span>
+              <div class="plan-content">
+                <h3>Corte e Barba</h3>
+                <p class="plan-days">Segunda à sexta</p>
+                <ul class="plan-features">
+                  <li>Corte seu cabelo quantas vezes quiser</li>
+                  <li>Faça sua barba quantas vezes quiser</li>
+                  <li>Pezinho e Penteado</li>
+                </ul>
+                <p class="plan-price">R$169,90 <span>mensais</span></p>
+                <button class="plan-button" type="button">Assinar plano</button>
+              </div>
+            </article>
+
+            <article class="plan-card">
+              <div class="plan-content">
+                <h3>Barba Terapia</h3>
+                <p class="plan-days">Segunda à sexta</p>
+                <ul class="plan-features">
+                  <li>Pezinho</li>
+                  <li>Faça sua barba quantas vezes quiser</li>
+                </ul>
+                <p class="plan-price">R$99,90 <span>mensais</span></p>
+                <button class="plan-button" type="button">Assinar plano</button>
+              </div>
+            </article>
+
+            <article class="plan-card">
+              <div class="plan-content">
+                <h3>Plano One</h3>
+                <p class="plan-days">Segunda à sexta</p>
+                <ul class="plan-features">
+                  <li>Corte único ao mês</li>
+                </ul>
+                <p class="plan-price">R$49,90 <span>mensais</span></p>
+                <button class="plan-button" type="button">Assinar plano</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section
+        class="location-section"
+        id="localizacao"
+        aria-labelledby="location-title"
+      >
+        <h2 id="location-title">Nossa <span>Localização</span></h2>
+
+        <div class="location-card">
+          <div class="location-photo">
+            <img
+              src="https://convidatasshop.wordpress.com/wp-content/uploads/2026/07/inserir-um-titulo-12.png"
+              alt="Fachada da Tefinha Barbearia"
+            />
+          </div>
+
+          <div class="location-info">
+            <div class="location-detail">
+              <img
+                class="location-icon-image"
+                src="https://img.icons8.com/ios/50/ffffff/marker--v1.png"
+                alt=""
+              />
+              <p>
+                Quadra 103 Norte, Avenida LO 02, conjunto 04,<br />
+                lote 01 - E Condomínio Pátio 103 norte, Sala<br />
+                Comercial 04
+              </p>
+            </div>
+
+            <div class="location-detail">
+              <img
+                class="location-icon-image"
+                src="https://img.icons8.com/ios/50/ffffff/clock--v1.png"
+                alt=""
+              />
+              <p>
+                Seg a Sex: 09h às 20h<br />
+                Sáb: 09h às 16h
+              </p>
+            </div>
+
+            <a
+              class="maps-button"
+              href="https://www.google.com/maps/search/?api=1&amp;query=Quadra%20103%20Norte%20Avenida%20LO%2002%20Condom%C3%ADnio%20P%C3%A1tio%20103%20Norte%20Palmas"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Abrir no Google Maps
+            </a>
+          </div>
+        </div>
+      </section>
+      <section
+        class="testimonials-section"
+        id="clientes"
+        aria-labelledby="testimonials-title"
+      >
+        <h2 id="testimonials-title">O que nossos clientes dizem:</h2>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="testimonial-header">
+              <span class="testimonial-avatar avatar-rose" aria-hidden="true">MO</span>
+              <div>
+                <h3>Mariana Oliveira</h3>
+                <p class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</p>
+              </div>
+            </div>
+            <p class="testimonial-comment">
+              Sempre acompanhando meu marido enquanto ele recebe um excelente
+              atendimento. Dá pra perceber o cuidado e compromisso com cada
+              cliente. Um ambiente abençoado por Deus.
+            </p>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-header">
+              <span class="testimonial-avatar avatar-gray" aria-hidden="true">BB</span>
+              <div>
+                <h3>Baltazar Baltazar</h3>
+                <p class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</p>
+              </div>
+            </div>
+            <p class="testimonial-comment">
+              A Tefinha é uma profissional de mão cheia, super atenciosa e com um
+              talento incrível para cortes e barbas. Fiquei extremamente
+              satisfeito com o meu corte. Todos os profissionais realmente
+              entendem o que o cliente quer e entregam um resultado impecável.
+              A qualidade dos produtos utilizados também é notável, deixando o
+              cabelo e a barba macios e bem cuidados. Além do serviço de alta
+              qualidade, o atendimento é excelente. Se você está procurando uma
+              barbearia de confiança na zona norte de Palmas, com certeza a
+              Tefinha Barbearia é o lugar certo. Recomendo de olhos fechados!
+            </p>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-header">
+              <span class="testimonial-avatar avatar-blue" aria-hidden="true">RG</span>
+              <div>
+                <h3>Reynnaldo Garcia Silva Rei</h3>
+                <p class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</p>
+              </div>
+            </div>
+            <p class="testimonial-comment">
+              Trabalho de excelência, ambiente acolhedor e climatizado,
+              profissionais extremamente dedicados... muito bom ter essa
+              experiência de ser cliente da Tefinha Barbearia.
+            </p>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-header">
+              <span class="testimonial-avatar avatar-charcoal" aria-hidden="true">FL</span>
+              <div>
+                <h3>Fellipe Landim</h3>
+                <p class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</p>
+              </div>
+            </div>
+            <p class="testimonial-comment">
+              Ótimo ambiente, atendimento personalizado, barbeiros super
+              educados, bem humorados, ar condicionado funcionando perfeitamente,
+              barbearia acolhedora, muito limpa e organizada.
+            </p>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-header">
+              <span class="testimonial-avatar avatar-gold" aria-hidden="true">CS</span>
+              <div>
+                <h3>Chrislânya Silva</h3>
+                <p class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</p>
+              </div>
+            </div>
+            <p class="testimonial-comment">
+              A Tefinha foi a única barbearia em Palmas que encontrei confiança
+              para cortar meu cabelo cacheado, quem sabe: sabe! A melhor em
+              atendimento, conforto e segurança. Além de pontualidade que conta
+              muito. Indico sempre, não tem erro.
+            </p>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-header">
+              <span class="testimonial-avatar avatar-red" aria-hidden="true">MV</span>
+              <div>
+                <h3>Marcus Vinicius Silva</h3>
+                <p class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</p>
+              </div>
+            </div>
+            <p class="testimonial-comment">
+              A melhor barbearia de Palmas! O atendimento é de excelência, com
+              uma equipe extremamente receptiva, sempre disposta a oferecer o
+              melhor serviço possível. O acolhimento faz toda a diferença — você
+              se sente valorizado desde o momento em que entra até a hora de sair.
+              Um lugar que realmente preza pela qualidade e pelo cuidado com o
+              cliente.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="team-section" id="time" aria-labelledby="team-title">
+        <h2 id="team-title">
+          <span>O melhor time</span> de Palmas, Tocantins
+        </h2>
+
+        <div class="team-grid">
+          <article class="team-member">
+            <img
+              src="https://convidatasshop.wordpress.com/wp-content/uploads/2026/07/inserir-um-titulo-25.png"
+              alt="Tefinha, barbeira da Tefinha Barbearia"
+            />
+            <div class="team-member-info">
+              <h3>Tefinha</h3>
+              <p>Chefe e Barbeira há +8 anos</p>
+            </div>
+          </article>
+
+          <article class="team-member">
+            <img
+              src="https://convidatasshop.wordpress.com/wp-content/uploads/2026/07/inserir-um-titulo-20.png"
+              alt="Ghabriel, barbeiro da Tefinha Barbearia"
+            />
+            <div class="team-member-info">
+              <h3>Ghabriel</h3>
+              <p>Barbeiro há +X anos</p>
+            </div>
+          </article>
+
+          <article class="team-member">
+            <img
+              src="https://convidatasshop.wordpress.com/wp-content/uploads/2026/07/inserir-um-titulo-21.png"
+              alt="Samuel, barbeiro da Tefinha Barbearia"
+            />
+            <div class="team-member-info">
+              <h3>Samuel</h3>
+              <p>Barbeiro há +X anos</p>
+            </div>
+          </article>
+
+          <article class="team-member">
+            <img
+              src="https://convidatasshop.wordpress.com/wp-content/uploads/2026/07/inserir-um-titulo-22.png"
+              alt="Lucas, barbeiro da Tefinha Barbearia"
+            />
+            <div class="team-member-info">
+              <h3>Lucas</h3>
+              <p>Barbeiro há +X anos</p>
+            </div>
+          </article>
+
+          <article class="team-member">
+            <img
+              src="https://convidatasshop.wordpress.com/wp-content/uploads/2026/07/inserir-um-titulo-23.png"
+              alt="Maikon, barbeiro da Tefinha Barbearia"
+            />
+            <div class="team-member-info">
+              <h3>Maikon</h3>
+              <p>Barbeiro há +X anos</p>
+            </div>
+          </article>
+
+          <article class="team-member">
+            <img
+              src="https://convidatasshop.wordpress.com/wp-content/uploads/2026/07/inserir-um-titulo-24.png"
+              alt="Fabrício, barbeiro da Tefinha Barbearia"
+            />
+            <div class="team-member-info">
+              <h3>Fabrício</h3>
+              <p>Barbeiro há +X anos</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <nav class="footer-navigation" aria-label="Navegação do rodapé">
+          <div>
+            <a href="#inicio">Início</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#planos">Planos</a>
+          </div>
+          <div>
+            <a href="#localizacao">Localização</a>
+            <a href="#clientes">Clientes</a>
+            <a href="#time">Time</a>
+          </div>
+        </nav>
+
+        <div class="footer-brand">
+          <img
+            src="https://convidatasshop.wordpress.com/wp-content/uploads/2026/07/photoroom_20260725_172502.png"
+            alt="Tefinha Barbearia"
+          />
+          <div class="footer-socials">
+            <a
+              href="https://www.instagram.com/tefinha_barbearia/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                class="footer-social-logo"
+                src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new.png"
+                alt=""
+              />
+              @tefinha_barbearia
+            </a>
+            <a
+              href="https://wa.me/5563991396063"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                class="footer-social-logo"
+                src="https://img.icons8.com/ios-filled/50/ffffff/whatsapp--v1.png"
+                alt=""
+              />
+              63 99139-6063
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-details">
+          <div class="footer-detail">
+            <img
+              class="location-icon-image"
+              src="https://img.icons8.com/ios/50/ffffff/marker--v1.png"
+              alt=""
+            />
+            <p>
+              Quadra 103 Norte, Avenida LO 02 conjunto 04,<br />
+              lote 01 - E Condomínio Pátio 103 norte, Sala<br />
+              Comercial 04
+            </p>
+          </div>
+          <div class="footer-detail">
+            <img
+              class="location-icon-image"
+              src="https://img.icons8.com/ios/50/ffffff/clock--v1.png"
+              alt=""
+            />
+            <p>
+              Seg a Sex: 09h às 20h<br />
+              Sáb: 09h às 16h
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      class="floating-whatsapp"
+      href="https://wa.me/5563991396063?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Tefinha%20Barbearia."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Agendar pelo WhatsApp"
+    >
+      <img
+        src="https://img.icons8.com/ios-filled/50/ffffff/whatsapp--v1.png"
+        alt=""
+      />
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
